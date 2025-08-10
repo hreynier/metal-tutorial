@@ -5,7 +5,6 @@
 //  Created by Harvey Reynier on 10/08/2025.
 //
 
-#define STB_IMAGE_IMPLEMENTATION
 #include "mtl_engine.hpp"
 
 int main() {

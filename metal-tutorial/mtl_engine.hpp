@@ -12,6 +12,12 @@
 #include <QuartzCore/QuartzCore.hpp>
 #include <simd/simd.h>
 
+#include "VertexData.hpp"
+#include "Texture.hpp"
+#include <stb/stb_image.h>
+
+#include <filesystem>
+
 class MTLEngine {
 public:
     void init();
@@ -22,7 +28,7 @@ private:
     void initDevice();
     void initWindow();
     
-    void createTriangle();
+    void createSquare();
     void createDefaultLibrary();
     void createCommandQueue();
     void createRenderPipeline();
@@ -43,5 +49,7 @@ private:
     MTL::CommandQueue* metalCommandQueue;
     MTL::CommandBuffer* metalCommandBuffer;
     MTL::RenderPipelineState* metalRenderPS0;
-    MTL::Buffer* triangleVertexBuffer;
+    MTL::Buffer* squareVertexBuffer;
+    
+    Texture* grassTexture;
 };
